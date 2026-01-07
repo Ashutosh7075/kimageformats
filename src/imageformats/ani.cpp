@@ -60,6 +60,8 @@ struct CursorDirEntry {
 
 ANIHandler::ANIHandler() = default;
 
+// Determines whether the input device contains a valid ANI image.
+// Used by the image handler to decide if this format can be processed.
 bool ANIHandler::canRead() const
 {
     if (canRead(device())) {
